@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — the Alvarez household budget</title>
+<meta name="description" content="A working household budget site: plan the month, track every expense, pay the bills on time and watch the savings goals grow.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <span class="brand-name">Hearth <span class="amp">&amp;</span> Ledger</span>
+    <span class="brand-sub">the Alvarez household</span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/planner" data-route="planner">Planner</a>
+    <a href="#/expenses" data-route="expenses">Expenses</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="month-switch" role="group" aria-label="Budget month">
+    <button id="month-prev" type="button" aria-label="Previous month">‹</button>
+    <span id="month-label">November 2026</span>
+    <button id="month-next" type="button" aria-label="Next month">›</button>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>Hearth &amp; Ledger — a budget kept by the Alvarez household, Maya &amp; Daniel, with Leo (9) and June (6). Every figure on this site is the household's own record; nothing leaves this browser.</p>
+  <p><button id="reset-data" type="button" class="linklike">Reset to the sample month</button> · Works offline — no account, no network, your numbers stay on your device.</p>
+</footer>
+</body>
+</html>
