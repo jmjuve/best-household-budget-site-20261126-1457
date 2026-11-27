@@ -170,7 +170,7 @@ export function renderPlanner() {
           <td><b>${c.label}</b></td>
           <td class="muted">${c.group === 'needs' ? 'Needs' : c.group === 'wants' ? 'Wants' : 'Savings'}</td>
           <td class="num">${money(spent)}</td>
-          <td class="amt"><input class="plan-input" type="number" min="0" step="5" value="${planned}" data-plan="${c.id}" aria-label="Planned amount for ${c.label}"></td>
+          <td class="amt"><input class="plan-input" type="number" min="0" step="1" value="${planned}" data-plan="${c.id}" aria-label="Planned amount for ${c.label}"></td>
           <td class="amt num" style="color:${planned - spent < 0 ? '#b3402e' : '#1f4d3a'}">${money(planned - spent)}</td>
         </tr>`;
       }).join('')}
@@ -250,7 +250,7 @@ export function renderGoals() {
         <p><b class="num">${money(g.saved)}</b> of <b class="num">${money(g.target)}</b> · ${remaining > 0 ? `<b class="num">${money(remaining)}</b> to go` : 'Done — fully funded!'}</p>
         <form class="slider-row" data-goal-form="${g.id}">
           <label for="add-${g.id}" style="margin:0">Add $</label>
-          <input id="add-${g.id}" type="number" min="1" step="5" placeholder="50" style="width:110px" required>
+          <input id="add-${g.id}" type="number" min="1" step="1" placeholder="50" style="width:110px" required>
           <button class="btn small" type="submit">Add to goal</button>
         </form>
       </div>`;
@@ -260,7 +260,7 @@ export function renderGoals() {
     <h2>Start a new goal</h2>
     <form id="goal-form" class="grid-form" style="grid-template-columns: 2fr 1fr auto">
       <div><label for="g-name">What are you saving for?</label><input id="g-name" type="text" maxlength="60" placeholder="e.g. Christmas presents" required></div>
-      <div><label for="g-target">Target ($)</label><input id="g-target" type="number" min="1" step="10" placeholder="500" required></div>
+      <div><label for="g-target">Target ($)</label><input id="g-target" type="number" min="1" step="1" placeholder="500" required></div>
       <div><button class="btn" type="submit">Create goal</button></div>
     </form>
   </div>`;
